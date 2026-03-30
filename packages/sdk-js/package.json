@@ -50,7 +50,7 @@
     "@togglebox/flags": "workspace:*",
     "@togglebox/stats": "workspace:*",
     "tsup": "^8.5.1",
-    "typescript": "^5.7.2"
+    "typescript": "^6.0.2"
   },
   "publishConfig": {
     "access": "public"
